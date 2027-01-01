@@ -1,14 +1,14 @@
 {
- "guncelleme": "2027-01-01T13:45:07+00:00",
+ "guncelleme": "2027-01-01T22:46:56+00:00",
  "yemek": {
   "ogrenci": {
    "ogle": {
-    "2027-01-01": "RESMİ TATİL",
     "2027-01-04": "Sebzeli Nohut\nNaneli Yoğurt Çorba (1,3,4)\nEtli Pirinç Pilavı\nAyran (4)",
     "2027-01-05": "Pideli Köfte (4,3,1)\nKafkas Çorba (1,4,9)\nHaydari (4)\nGazoz",
     "2027-01-06": "Bahçevan Kebap\nEzogelin Çorba (1)\nYoğurtlu Makarna (1,4)\nAnkara Burma (11,4,1)",
     "2027-01-07": "Tavuk Beğendi (1,4)\nKırmızı Mercimek Çorba (1)\nSalçalı Bulgur Pilavı (1)\nPeynirli Roka Salata (4)",
     "2027-01-08": "Fırın Palamut (5)\nTarhana Çorba (1,4)\nPiyaz (12)\nİrmik Helvası (1,11)",
+    "2027-01-01": "RESMİ TATİL",
     "2027-01-11": "Sebzeli Piliç\nTarhana Çorba (1,4)\nNapoliten Soslu Makarna (1)\nPortakal",
     "2027-01-12": "Dana Tandır/Patates Püresi (4,1)\nKırmızı Mercimek Çorba (1)\nİç Pilav (11)\nFırın Sütlaç (1,3,4,11)",
     "2027-01-13": "Çiftlik Köfte (1,3)\nYayla Çorba (1,3,4)\nKuskus Salatası (1,12)\nAyran (4)",
@@ -26,12 +26,12 @@
     "2027-01-29": "Pastırmalı Kuru Fasülye (1)\nTavuklu Çerkez Çorba (4,3,1)\nSebzeli Pirinç Pilavı\nKarışık Turşu (12)"
    },
    "aksam": {
-    "2027-01-01": "RESMİ TATİL",
     "2027-01-04": "Tavuklu Kapama (11)\nSütlü Domates Çorba (1,4)\nBiber Borani (4)\nHaşhaşlı Revani (1,3)",
     "2027-01-05": "Zeytinyağlı Ispanak/Yoğurt (4)\nKırmızı Mercimek Çorba (1)\nKıymalı Börek (4,3,1)\nKarışık Komposto",
     "2027-01-06": "Etli Kuru Fasülye\nTerbiyeli Tel Şehriye Çorba (1,3,4)\nArpa Şehriyeli Pirinç Pilavı (1)\nKarışık Turşu (12)",
     "2027-01-07": "Şehriyeli Güveç (1)\nMinestrone Çorba (9,4,3,1)\nPembe Sultan (4,12)\nTiramisu (1,3,4)",
     "2027-01-08": "Çardak Köfte (1,3,4)\nEzogelin Çorba (1)\nPeynirli Puf Böreği (4,3,1)\nElma",
+    "2027-01-01": "RESMİ TATİL",
     "2027-01-11": "Pilav Üstü Et Döner\nDomatesli Şehriye Çorba (1)\nMevsim Salata\nAyran (4)",
     "2027-01-12": "Etli Patates\nTavuksuyu Çorba (1,3,4)\nTel Şehriyeli Bulgur Pilavı (1)\nIspanak Borani (4)",
     "2027-01-13": "Domatesli Biberli Tavuk Pirzola / Patates Kızartması\nEzogelin Çorba (1)\nArpa Şehriyeli Pirinç Pilavı (1)\nBurma Kadayıf (11,4,1)",
@@ -51,12 +51,12 @@
   },
   "vejetaryen": {
    "ogle": {
-    "2027-01-01": "RESMİ TATİL",
     "2027-01-04": "Naneli Yoğurt Çorba (1,3,4)\nSebzeli Nohut\nZeytinyağlı Brokoli - Havuç\nSade Pirinç Pilavı\nZeytin Piyazı (12)\nAyran (4)",
     "2027-01-05": "Kafkas Çorba (1,4,9)\nSebzeli Kuru Börülce\nZeytinyağlı Enginar Dolma\nZerdeçallı Bulgur Salata (1)\nHaydari (4)\nMeyve",
     "2027-01-06": "Ezogelin Çorba (1)\nFalafel (1,3,4,14)\nZeytinyağlı Bamya\nYoğurtlu Makarna (1,4)\nPancar Salata (12)\nAnkara Burma (11,4,1)",
     "2027-01-07": "Kırmızı Mercimek Çorba (1)\nSebzeli Kuru Fasülye\nIspanak Graten (4,1)\nSalçalı Bulgur Pilavı (1)\nPeynirli Roka Salata (4)\nYoğurt (4)",
     "2027-01-08": "Tarhana Çorba (1,4)\nPiyaz (12)\nZeytinyağlı Pırasa\nYoğurtlu Erişte Salatası (1,4,12)\nHavuç - Turp Salatası\nİrmik Helvası (1,11)",
+    "2027-01-01": "RESMİ TATİL",
     "2027-01-11": "Tarhana Çorba (1,4)\nNohut Tava\nZeytinyağlı Taze Fasülye\nNapoliten Soslu Makarna (1)\nMercimek Köfte / Marul (1)\nPortakal",
     "2027-01-12": "Kırmızı Mercimek Çorba (1)\nMantar Sote (12)\nZeytinyağlı Şakşuka\nİç Pilav (11)\nYoğurtlu Cevizli Kereviz Salata (4,9,11)\nFırın Sütlaç (1,3,4,11)",
     "2027-01-13": "Patates Salatası (12)\nPeynirli Su Böreği (1,3,4)\nKısır (1,12)\nYoğurtlu Makarna Salatası (1,4,12)\nMercimek Köfte / Marul (1)\nÇikolata Rüyası (1,3,4)",
@@ -74,12 +74,12 @@
     "2027-01-29": "Tutmaç Çorba (1,3,4)\nSebzeli Kuru Fasülye\nZeytinyağlı Lahana Sarma\nSebzeli Pirinç Pilavı\nKarışık Turşu (12)\nYoğurt (4)"
    },
    "aksam": {
-    "2027-01-01": "RESMİ TATİL",
     "2027-01-04": "Sütlü Domates Çorba (1,4)\nYeşil Mercimek Salatası (12)\nZeytinyağlı Bezelye\nKısır (1,12)\nBiber Borani (4)\nHaşhaşlı Revani (1,3)",
     "2027-01-05": "Kırmızı Mercimek Çorba (1)\nNohut Tava\nZeytinyağlı Ispanak / Yoğurt (4)\nPatatesli Gül Böreği (1,3,4)\nKoslov (4)\nKarışık Komposto",
     "2027-01-06": "Terbiyeli Tel Şehriye Çorba (1,3,4)\nSebzeli Kuru Fasülye\nPatlıcan İmambayıldı\nArpa Şehriyeli Pirinç Pilavı (1)\nYoğurtlu Köz Biber Salata (4)\nKarışık Turşu (12)",
     "2027-01-07": "Minestrone Çorba (9,4,3,1)\nVegan Fajita (12)\nZeytinyağlı Ayvalı Kereviz (9)\nArpa Şehriye Pilavı (1)\nPembe Sultan (4,12)\nTiramisu (1,3,4)",
     "2027-01-08": "Ezogelin Çorba (1)\nSebzeli Barbunya\nYoğurtlu Havuç Karnabahar Kızartma (1,3,4)\nPeynirli Puf Böreği (4,3,1)\nHaydari (4)\nElma",
+    "2027-01-01": "RESMİ TATİL",
     "2027-01-11": "Domatesli Şehriye Çorba (1)\nSebzeli Barbunya\nZerdeçallı Karnabahar - Havuç\nSade Pirinç Pilavı\nMevsim Salata\nAyran (4)",
     "2027-01-12": "Kremalı Mantar Çorba (1,4)\nKuru Börülce Salatası\nZeytinyağlı Kapuska\nTel Şehriyeli Bulgur Pilavı (1)\nIspanak Borani (4)\nMeyve",
     "2027-01-13": "Ezogelin Çorba (1)\nSebzeli Nohut\nZeytinyağlı Brokoli - Havuç\nArpa Şehriyeli Pirinç Pilavı (1)\nRenk Cümbüşü (4,12)\nBurma Kadayıf (11,4,1)",
@@ -99,12 +99,12 @@
   },
   "personel": {
    "ogle": {
-    "2027-01-01": "RESMİ TATİL\nKahvaltı Menüsü\nSadece Merkez Öğrenci Yemekhanesinde sunulmaktadır.",
     "2027-01-04": "Sebzeli Nohut\nNaneli Yoğurt Çorba (1,3,4)\nEtli Pirinç Pilavı\nAyran (4)",
     "2027-01-05": "Pideli Köfte (4,3,1)\nKafkas Çorba (1,4,9)\nHaydari (4)\nGazoz",
     "2027-01-06": "Bahçevan Kebap\nEzogelin Çorba (1)\nYoğurtlu Makarna (1,4)\nAnkara Burma (11,4,1)",
     "2027-01-07": "Tavuk Beğendi (1,4)\nKırmızı Mercimek Çorba (1)\nSalçalı Bulgur Pilavı (1)\nPeynirli Roka Salata (4)",
-    "2027-01-08": "Fırın Palamut (5)\nTarhana Çorba (1,4)\nPiyaz (12)\nİrmik Helvası (1,11)",
+    "2027-01-08": "Fırın Palamut (5)\nTarhana Çorba (1,4)\nPiyaz (12)\nİrmik Helvası (1,11)\nKahvaltı Menüsü\nSadece Merkez Öğrenci Yemekhanesinde sunulmaktadır.",
+    "2027-01-01": "RESMİ TATİL",
     "2027-01-11": "Sebzeli Piliç\nTarhana Çorba (1,4)\nNapoliten Soslu Makarna (1)\nPortakal",
     "2027-01-12": "Dana Tandır/Patates Püresi (4,1)\nKırmızı Mercimek Çorba (1)\nİç Pilav (11)\nFırın Sütlaç (1,3,4,11)",
     "2027-01-13": "Çiftlik Köfte (1,3)\nYayla Çorba (1,3,4)\nKuskus Salatası (1,12)\nAyran (4)",
@@ -128,7 +128,7 @@
    "b": "7592 SAYILI AF KANUNU KAPSAMINDA \"BAHAR YARIYILI\" YATAY GEÇİŞ BAŞVURU VE TAKVİMİ (Önlisans-Lisans)",
    "u": "https://www.uludag.edu.tr/iibf/7592-sayili-af-kanunu-kapsaminda-bahar-yariyili-yatay-gecis-basvuru-ve-takvimi-onlisans-lisans-102031",
    "t": "2026-12-31",
-   "i": "7592 Sayılı Af Kanunu Kapsamında \"Bahar Yarıyılı\" Yatay Geçiş Başvuruları ve Takvimi (Önlisans-Lisans)\n\nBilgi\n\nOkunma Sayısı: 26\n\nEklenme Tarihi: 31.12.2026\n\nGüncelleme Tarihi: 31.12.2026 15:01:29\n\nPaylaş",
+   "i": "7592 Sayılı Af Kanunu Kapsamında \"Bahar Yarıyılı\" Yatay Geçiş Başvuruları ve Takvimi (Önlisans-Lisans)\n\nBilgi\n\nOkunma Sayısı: 40\n\nEklenme Tarihi: 31.12.2026\n\nGüncelleme Tarihi: 31.12.2026 15:01:29\n\nPaylaş",
    "e": [
     [
      "FAKÜLTE TARİHÇESİ",
@@ -141,7 +141,7 @@
    "b": "MERKEZİ YERLEŞTİRME PUANI İLE (Ek Madde-1) YATAY GEÇİŞ KONTENJANLARI (2026-2027 Eğitim-Öğretim Yılı Bahar Yarıyılı)",
    "u": "https://www.uludag.edu.tr/iibf/merkezi-yerlestirme-puani-ile-ek-madde-1-yatay-gecis-kontenjanlari-2026-2027-egitim-ogretim-yili--102030",
    "t": "2026-12-31",
-   "i": "Bilgi\n\nOkunma Sayısı: 38\n\nEklenme Tarihi: 31.12.2026\n\nGüncelleme Tarihi: 31.12.2026 15:00:15\n\nPaylaş",
+   "i": "Bilgi\n\nOkunma Sayısı: 54\n\nEklenme Tarihi: 31.12.2026\n\nGüncelleme Tarihi: 31.12.2026 15:00:15\n\nPaylaş",
    "e": [
     [
      "FAKÜLTE TARİHÇESİ",
@@ -154,7 +154,7 @@
    "b": "KURUM İÇİ YATAY GEÇİŞ KONTENJANLARI (2026-2027 Eğitim-Öğretim Yılı Bahar Yarıyılı)",
    "u": "https://www.uludag.edu.tr/iibf/kurum-ici-yatay-gecis-kontenjanlari-2026-2027-egitim-ogretim-yili-bahar-yariyili-102029",
    "t": "2026-12-31",
-   "i": "Bilgi\n\nOkunma Sayısı: 23\n\nEklenme Tarihi: 31.12.2026\n\nGüncelleme Tarihi: 31.12.2026 14:59:29\n\nPaylaş",
+   "i": "Bilgi\n\nOkunma Sayısı: 31\n\nEklenme Tarihi: 31.12.2026\n\nGüncelleme Tarihi: 31.12.2026 14:59:29\n\nPaylaş",
    "e": [
     [
      "FAKÜLTE TARİHÇESİ",
@@ -167,7 +167,7 @@
    "b": "ÇİFT ANADAL VE YAN DAL PROGRAMI KONTENJANLARI İLE BAŞVURU KOŞULLARI (2026-2027 Bahar Yarıyılı)",
    "u": "https://www.uludag.edu.tr/iibf/cift-anadal-ve-yan-dal-programi-kontenjanlari-ile-basvuru-kosullari-2026-2027-bahar-yariyili-102028",
    "t": "2026-12-31",
-   "i": "Bilgi\n\nOkunma Sayısı: 24\n\nEklenme Tarihi: 31.12.2026\n\nGüncelleme Tarihi: 31.12.2026 14:58:48\n\nPaylaş",
+   "i": "Bilgi\n\nOkunma Sayısı: 33\n\nEklenme Tarihi: 31.12.2026\n\nGüncelleme Tarihi: 31.12.2026 14:58:48\n\nPaylaş",
    "e": [
     [
      "FAKÜLTE TARİHÇESİ",
@@ -180,7 +180,7 @@
    "b": "ÖĞRENCİ İLETİŞİM",
    "u": "https://www.uludag.edu.tr/iibf/ogrenci-iletisim-101666",
    "t": "2026-12-23",
-   "i": "Bilgi\n\nOkunma Sayısı: 274\n\nEklenme Tarihi: 23.12.2026\n\nGüncelleme Tarihi: 23.12.2026 11:05:03\n\nPaylaş",
+   "i": "Bilgi\n\nOkunma Sayısı: 279\n\nEklenme Tarihi: 23.12.2026\n\nGüncelleme Tarihi: 23.12.2026 11:05:03\n\nPaylaş",
    "e": [
     [
      "FAKÜLTE TARİHÇESİ",
@@ -193,7 +193,7 @@
    "b": "TÜRK DİLİ / ATATÜRK İLKELERİ VE İNKILAP TARİHİ / YABANCI DİL DERSLERİ GÜZ YARIYILI YARIYILSONU SINAV PROGRAMI",
    "u": "https://www.uludag.edu.tr/iibf/turk-dili-ataturk-ilkeleri-ve-inkilap-tarihi-yabanci-dil-dersleri-guz-yariyili-yariyilsonu-sinav-101661",
    "t": "2026-12-23",
-   "i": "TÜRK DİLİ DERSİ SINAV PROGRAMI İÇİN TIKLAYINIZ\n\nATATÜRK İLKELERİ VE İNKILAP TARİHİ DERSİ SINAV PROGRAMI İÇİN TIKLAYINIZ\n\nYA BANCI DİLLER DERSİ SINAV PROGRAMI İÇİN TIKLAYINIZ\n\nBilgi\n\nOkunma Sayısı: 507\n\nEklenme Tarihi: 23.12.2026\n\nGüncelleme Tarihi: 25.12.2026 16:47:55\n\nPaylaş",
+   "i": "TÜRK DİLİ DERSİ SINAV PROGRAMI İÇİN TIKLAYINIZ\n\nATATÜRK İLKELERİ VE İNKILAP TARİHİ DERSİ SINAV PROGRAMI İÇİN TIKLAYINIZ\n\nYA BANCI DİLLER DERSİ SINAV PROGRAMI İÇİN TIKLAYINIZ\n\nBilgi\n\nOkunma Sayısı: 545\n\nEklenme Tarihi: 23.12.2026\n\nGüncelleme Tarihi: 25.12.2026 16:47:55\n\nPaylaş",
    "e": [
     [
      "FAKÜLTE TARİHÇESİ",
@@ -222,7 +222,7 @@
    "b": "MAZERET SINAVI HAKKINDA BİLGİLENDİRME",
    "u": "https://www.uludag.edu.tr/iibf/mazeret-sinavi-hakkinda-bilgilendirme-101657",
    "t": "2026-12-23",
-   "i": "MAZERET SINAVINA BAŞVURU KOŞULLARI\n\nSINAV ÇAKIŞMASI: Aynı dönem (yarıyıl) derslerinden bir günde 3 ve üstü dersten (5/i dersleri hariç) sınava girecek öğrenciler ile sınav programında aynı saatte olmak kaydı ile çakışan dersleri olan öğrenciler mazeret sınavından yararlanabileceklerdir. Sınav çakışması olan öğrenciler web sitesinden indirecekleri mazeret sınavı başvuru dilekçesi ( MAZERET BAŞVURU FORMU İÇİN TIKLAYINIZ ) ile birlikte sınav programında çakışan derlerini işaretleyerek mazeretiibf@uludag.edu.tr adresine mail atmalıdırlar.\n\nFAKÜLTEMİZDEN DERS ALAN DİĞER FAKÜLTE ÖĞRENCİLERİ : ders çakışması durumunda fakültemizden aldığı dersin mazeretine katılmak istiyorsa, kendi fakültesindeki sınav programının linkini mail adresine eklemelidir\n\nSAĞLIK SORUNU VE DİĞER MAZERETLER: B.U.Ü. Önlisans ve Lisans Eğitim Öğretim Yönetmeliğinin 30. Maddesi uyarınca yarıyıl sonu sınavları için öğrenciye mazeret sınav hakkı VERİLMEMEKTEDİR .\n\nB UÜ ÖNLİSANS VE LİSANS EĞİTİM-ÖĞRETİM YÖNETMELİĞİN :\n\nMADDE 30 – (5) Sınav programdaki çakışmalar haklı ve geçerli neden kabul edilir. Çakışma nedeniyle mazeret sınavı yapılacak olması halinde sınav tarihleri ilgili birim/bölüm tarafından duyurulur. (6) Beşinci fıkra hükmü saklı kalmak kaydıyla yarıyıl/yılsonu sınavları, bütünleme sınavları ve ek sınavlar için öğrenciye mazeret sınav hakkı verilmez.\n\nSON BAŞVURU TARİHİ: 08 OCAK 2027 CUMA\n\nMazeret sınavı başvurusu kabul edilen öğrencilerin listesi ve mazeret sınavlarının tarihleri daha sonra fakültemiz web sayfası üzerinden ilan edilecektir.\n\nBilgi\n\nOkunma Sayısı: 652\n\nEklenme Tarihi: 23.12.2026\n\nGüncelleme Tarihi: 25.12.2026 16:49:03\n\nPaylaş",
+   "i": "MAZERET SINAVINA BAŞVURU KOŞULLARI\n\nSINAV ÇAKIŞMASI: Aynı dönem (yarıyıl) derslerinden bir günde 3 ve üstü dersten (5/i dersleri hariç) sınava girecek öğrenciler ile sınav programında aynı saatte olmak kaydı ile çakışan dersleri olan öğrenciler mazeret sınavından yararlanabileceklerdir. Sınav çakışması olan öğrenciler web sitesinden indirecekleri mazeret sınavı başvuru dilekçesi ( MAZERET BAŞVURU FORMU İÇİN TIKLAYINIZ ) ile birlikte sınav programında çakışan derlerini işaretleyerek mazeretiibf@uludag.edu.tr adresine mail atmalıdırlar.\n\nFAKÜLTEMİZDEN DERS ALAN DİĞER FAKÜLTE ÖĞRENCİLERİ : ders çakışması durumunda fakültemizden aldığı dersin mazeretine katılmak istiyorsa, kendi fakültesindeki sınav programının linkini mail adresine eklemelidir\n\nSAĞLIK SORUNU VE DİĞER MAZERETLER: B.U.Ü. Önlisans ve Lisans Eğitim Öğretim Yönetmeliğinin 30. Maddesi uyarınca yarıyıl sonu sınavları için öğrenciye mazeret sınav hakkı VERİLMEMEKTEDİR .\n\nB UÜ ÖNLİSANS VE LİSANS EĞİTİM-ÖĞRETİM YÖNETMELİĞİN :\n\nMADDE 30 – (5) Sınav programdaki çakışmalar haklı ve geçerli neden kabul edilir. Çakışma nedeniyle mazeret sınavı yapılacak olması halinde sınav tarihleri ilgili birim/bölüm tarafından duyurulur. (6) Beşinci fıkra hükmü saklı kalmak kaydıyla yarıyıl/yılsonu sınavları, bütünleme sınavları ve ek sınavlar için öğrenciye mazeret sınav hakkı verilmez.\n\nSON BAŞVURU TARİHİ: 08 OCAK 2027 CUMA\n\nMazeret sınavı başvurusu kabul edilen öğrencilerin listesi ve mazeret sınavlarının tarihleri daha sonra fakültemiz web sayfası üzerinden ilan edilecektir.\n\nBilgi\n\nOkunma Sayısı: 674\n\nEklenme Tarihi: 23.12.2026\n\nGüncelleme Tarihi: 25.12.2026 16:49:03\n\nPaylaş",
    "e": [
     [
      "FAKÜLTE TARİHÇESİ",
@@ -239,7 +239,7 @@
    "b": "2026/2027 EĞİTİM-ÖĞRETİM YILI GÜZ YARIYILI YARIYILSONU SINAV PROGRAMI",
    "u": "https://www.uludag.edu.tr/iibf/20262027-egitim-ogretim-yili-guz-yariyili-yariyilsonu-sinav-programi-101656",
    "t": "2026-12-23",
-   "i": "2026-2027 EĞİTİM-ÖĞRETİM YILI GÜZ YARIYILI YARIYILSONU SINAV PROGRAMI İÇİN TIKLAYINIZ\n\nMAZERET SINAVI HAKKINDA BİLGİLENDİRME İÇİN TIKLAYINIZ\n\nBilgi\n\nOkunma Sayısı: 4148\n\nEklenme Tarihi: 23.12.2026\n\nGüncelleme Tarihi: 30.12.2026 16:09:27\n\nPaylaş",
+   "i": "2026-2027 EĞİTİM-ÖĞRETİM YILI GÜZ YARIYILI YARIYILSONU SINAV PROGRAMI İÇİN TIKLAYINIZ\n\nMAZERET SINAVI HAKKINDA BİLGİLENDİRME İÇİN TIKLAYINIZ\n\nBilgi\n\nOkunma Sayısı: 4293\n\nEklenme Tarihi: 23.12.2026\n\nGüncelleme Tarihi: 30.12.2026 16:09:27\n\nPaylaş",
    "e": [
     [
      "FAKÜLTE TARİHÇESİ",
@@ -256,7 +256,7 @@
    "b": "ULUSAL STAJ PROGRAMI 2027 YILI BAŞVURU SÜRESİ UZATILDI",
    "u": "https://www.uludag.edu.tr/iibf/ulusal-staj-programi-2027-yili-basvuru-suresi-uzatildi-101638",
    "t": "2026-12-22",
-   "i": "Yükseköğretim öğrencilerinin kamu kurumları ve özel sektör kuruluşları tarafından sunulan kariyer imkânlarından fırsat eşitliği ve liyakat esasları çerçevesinde yararlanmalarını amaçlayan Ulusal Staj Programı (USP) 2027 yılı başvuruları 26 Ekim 2026 tarihinde başlamıştır.\n\nDaha önce 14 Aralık 2026 tarihinde sona ereceği duyurulan başvuru süresi, programa gösterilen yoğun talep nedeniyle 11 Ocak 2027 Pazartesi günü saat 23.59'a kadar uzatılmıştır.\n\nÖğrencilerimizin başvurularını belirtilen süre içerisinde tamamlamaları önemle duyurulur.\n\nBaşvuru Adresi: https://ulusalstajprogrami.iskur.gov.tr\n\nBilgi\n\nOkunma Sayısı: 343\n\nEklenme Tarihi: 22.12.2026\n\nGüncelleme Tarihi: 22.12.2026 16:10:13\n\nPaylaş",
+   "i": "Yükseköğretim öğrencilerinin kamu kurumları ve özel sektör kuruluşları tarafından sunulan kariyer imkânlarından fırsat eşitliği ve liyakat esasları çerçevesinde yararlanmalarını amaçlayan Ulusal Staj Programı (USP) 2027 yılı başvuruları 26 Ekim 2026 tarihinde başlamıştır.\n\nDaha önce 14 Aralık 2026 tarihinde sona ereceği duyurulan başvuru süresi, programa gösterilen yoğun talep nedeniyle 11 Ocak 2027 Pazartesi günü saat 23.59'a kadar uzatılmıştır.\n\nÖğrencilerimizin başvurularını belirtilen süre içerisinde tamamlamaları önemle duyurulur.\n\nBaşvuru Adresi: https://ulusalstajprogrami.iskur.gov.tr\n\nBilgi\n\nOkunma Sayısı: 351\n\nEklenme Tarihi: 22.12.2026\n\nGüncelleme Tarihi: 22.12.2026 16:10:13\n\nPaylaş",
    "e": [
     [
      "FAKÜLTE TARİHÇESİ",
@@ -269,7 +269,7 @@
    "b": "BURSA ULUDAĞ ÜNİVERSİTESİ 2026 YILI MEMNUNİYET ANKETLERİ",
    "u": "https://www.uludag.edu.tr/iibf/bursa-uludag-universitesi-2026-yili-memnuniyet-anketleri-101042",
    "t": "2026-12-03",
-   "i": "Değerli Bursa Uludağ Üniversitesi Ailesi,\n\nÜniversitemizin sizlere sunduğu hizmetlerin kalitesini yükseltmek için görüşlerinize ihtiyaç duymaktayız. Bu kapsamda başlattığımız memnuniyet anketimize katılarak Üniversitemiz hakkında düşüncelerinizi bizimle paylaşmanız geleceğe yönelik kararlarımızda önemli rol oynayacaktır.\n\nAnketimize aşağıda yer alan bağlantı adreslerden ulaşabilirsiniz. Katılımınız için şimdiden teşekkür ederiz.\n\nAnketler 8 Ocak 2027 tarihi mesai bitimine kadar açık kalacaktır.\n\nSaygılarımızla,\n\nAnket Bağlantı Adresleri:\n\nÖnlisans ve Lisans Öğrenci Anketi\n\nLisansüstü Öğrenci Anketi\n\nMezunlar Anketi\n\nDış Paydaş Anketi\n\nAkademik Personel Anketi\n\nİdari Personel Anketi\n\nBilgi\n\nOkunma Sayısı: 1070\n\nEklenme Tarihi: 3.12.2026\n\nGüncelleme Tarihi: 25.12.2026 16:42:06\n\nPaylaş",
+   "i": "Değerli Bursa Uludağ Üniversitesi Ailesi,\n\nÜniversitemizin sizlere sunduğu hizmetlerin kalitesini yükseltmek için görüşlerinize ihtiyaç duymaktayız. Bu kapsamda başlattığımız memnuniyet anketimize katılarak Üniversitemiz hakkında düşüncelerinizi bizimle paylaşmanız geleceğe yönelik kararlarımızda önemli rol oynayacaktır.\n\nAnketimize aşağıda yer alan bağlantı adreslerden ulaşabilirsiniz. Katılımınız için şimdiden teşekkür ederiz.\n\nAnketler 8 Ocak 2027 tarihi mesai bitimine kadar açık kalacaktır.\n\nSaygılarımızla,\n\nAnket Bağlantı Adresleri:\n\nÖnlisans ve Lisans Öğrenci Anketi\n\nLisansüstü Öğrenci Anketi\n\nMezunlar Anketi\n\nDış Paydaş Anketi\n\nAkademik Personel Anketi\n\nİdari Personel Anketi\n\nBilgi\n\nOkunma Sayısı: 1077\n\nEklenme Tarihi: 3.12.2026\n\nGüncelleme Tarihi: 25.12.2026 16:42:06\n\nPaylaş",
    "e": [
     [
      "FAKÜLTE TARİHÇESİ",
